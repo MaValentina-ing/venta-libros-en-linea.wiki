@@ -1,0 +1,17 @@
+Welcome to the venta-libros-en-linea wiki!
+# <html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+HU001 | HU001
+-- | --
+HU001
+HISTORIAS DE USUARIO
+IDENTIFICADOR | HU001
+NOMBRE | CREACION DE CUENTAS
+DESCRIPCION | como usuario quiero crear una cuenta de usuario asociada con mi información personal como lo son : correo electrónico , información de tarjeta de crédito , nombres y apellidos.
+CRITERIOS DE ACEPTACION | el campo de nombre no puede estar vacío- Los nombres pueden tener 30 caracteres, no más.- El nombre es único y no está en uso.- El campo de contraseña no debe estar vacío.- Las contraseñas deben tener una longitud de al menos 8 caracteres.- Las contraseñas contienen al menos un número o un símbolo.- Las contraseñas deben tener 30 caracteres o menos.- La dirección del usuario debe contener una calle, número y región.- El campo de dirección no debe estar vacío.           - Las direcciones pueden tener hasta 30 caracteres.- El campo de la ciudad no debe estar vacío.- Los usuarios tienen que elegir una ciudad.- La ciudad seleccionada tiene que existir y tiene que ser dentro del rango de operación de la tienda web.- Los nombres de las ciudades pueden tener hasta 15 caracteres de largo.  - El espacio del código postal no puede estar vacío.- El código postal debe ser el asociadocon la ciudad seleccionada.- El código postal debe tener 6 caracteres-tiene que tener un espacio para país- El espacio del país no puede estar vacío-Los usuarios tienen que elegir un país de una lista, elel país debe estar asociado con el seleccionado en ciudad-El nombre del país puede tener hasta 15 caracteres.largo-El espacio del tipo de tarjeta no debe estar vacío.-El tipo de tarjeta puede ser uno de los siguientes: débito,crédito o PSE-El espacio tipo tarjeta puede contener hasta 18 caracteres-El espacio del número de tarjeta no debe estar vacío-El número de tarjeta puede estar entre 12 y 16caracteres -El número de tarjeta tiene que estar formado por números-La fecha de caducidad de la tarjeta no debe estar vacía-La fecha de vencimiento de la tarjeta debe estar especificada-La fecha de caducidad de la tarjeta estará expresada en el formato AA/MM/DD-Las preferencias de envío no deben estar vacías.-Los usuarios pueden elegir entre dos tipos de envío,-Normal o regalo-Debe haber un espacio para correo electrónico -La dirección de correo electrónico no puede estar vacía-Una dirección de correo electrónico debe ser formada por un usuario o nombre, un @ y un dominio-Los correos electrónicos pueden tener hasta 90 caracteres-se mostrara un espacio de confirmación del correo electrónico - Si los usuarios ingresan información incorrecta o existenespacios incompletos, e intenten confirmar la creación de la cuenta el sitio web no creará una cuenta ymostrará un mensaje mostrando en donde se encuentra la falla , los espacios archivados incorrectamente seránresaltado en rojo-Los usuarios ingresan la información necesariacorrectamente, se creará una cuenta de usuario,la información se guardará y se muestra el inicio de sesión--Debe haber un botón para cancelar la creación de la cuenta - Se genera un ID único para cada nuevo usuario registrado
+MOCUPS |  
+
+</html>
